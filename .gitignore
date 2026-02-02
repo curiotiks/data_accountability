@@ -1,3 +1,14 @@
+#Ranom
+.DS_Store
+.vscode/
+last_page_checkpoint.txt
+
+# Keep total data offline for now
+# Data
+downloaded/
+epstein_pdfs/
+doj_storage_state.json
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

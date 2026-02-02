@@ -1,0 +1,14 @@
+run_id,timestamp_utc,page_url,pdf_url,status,content_type,note
+20260202T041718Z,2026-02-02T04:17:53.806511,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=4,https://www.justice.gov/epstein/files/DataSet%209/EFTA00040611.pdf,404,text/html,404_not_found
+20260202T041718Z,2026-02-02T04:17:57.147152,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=5,https://www.justice.gov/epstein/files/DataSet%209/EFTA00040853.pdf,404,text/html,404_not_found
+20260202T041718Z,2026-02-02T04:18:14.862092,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=19,https://www.justice.gov/epstein/files/DataSet%209/EFTA00067267.pdf,404,text/html,404_not_found
+20260202T041718Z,2026-02-02T04:18:16.467323,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=20,https://www.justice.gov/epstein/files/DataSet%209/EFTA00067398.pdf,404,text/html,404_not_found
+20260202T042134Z,2026-02-02T04:21:50.616012,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=31,https://www.justice.gov/epstein/files/DataSet%209/EFTA00072840.pdf,404,text/html,404_not_found
+20260202T042134Z,2026-02-02T04:21:55.535255,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=33,https://www.justice.gov/epstein/files/DataSet%209/EFTA00073493.pdf,404,text/html,404_not_found
+20260202T042134Z,2026-02-02T04:21:59.370162,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=34,https://www.justice.gov/epstein/files/DataSet%209/EFTA00074119.pdf,404,text/html,404_not_found
+20260202T042322Z,2026-02-02T04:23:28.826938,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=37,https://www.justice.gov/epstein/files/DataSet%209/EFTA00075055.pdf,404,text/html,404_not_found
+20260202T042322Z,2026-02-02T04:23:37.837535,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=42,https://www.justice.gov/epstein/files/DataSet%209/EFTA00076625.pdf,404,text/html,404_not_found
+20260202T042322Z,2026-02-02T04:23:40.106604,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=42,https://www.justice.gov/epstein/files/DataSet%209/EFTA00076657.pdf,404,text/html,404_not_found
+20260202T042322Z,2026-02-02T04:23:47.053805,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=45,https://www.justice.gov/epstein/files/DataSet%209/EFTA00077606.pdf,404,text/html,404_not_found
+20260202T043952Z,2026-02-02T04:40:20.109781,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=64,https://www.justice.gov/epstein/files/DataSet%209/EFTA00083816.pdf,404,text/html,404_not_found
+20260202T043952Z,2026-02-02T04:42:23.345583,https://www.justice.gov/epstein/doj-disclosures/data-set-9-files?page=70,https://www.justice.gov/epstein/files/DataSet%209/EFTA00085291.pdf,404,text/html,404_not_found
